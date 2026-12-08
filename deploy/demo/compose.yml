@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_PASSWORD: ${EPOXIRON_DEMO_DB_ADMIN_PASSWORD:?Start through demo:db:setup}
+      POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+      EPOXIRON_DEMO_DB_PASSWORD: ${EPOXIRON_DEMO_DB_PASSWORD:?Start through demo:db:setup}
+    ports:
+      - "127.0.0.1:15432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/10-demo.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "epoxiron_demo", "-d", "epoxiron_demo"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+    restart: "no"
+
+volumes:
+  postgres_data:

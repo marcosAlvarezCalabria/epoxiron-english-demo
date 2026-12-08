@@ -1,0 +1,230 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Customer {
+  id                   String         @id @default(uuid())
+  name                 String
+  email                String?
+  phone                String?
+  address              String?
+  notes                String?
+  vat                  String?
+  legalName            String?
+  fiscalStreet         String?
+  fiscalStreet2        String?
+  fiscalCity           String?
+  fiscalZip            String?
+  fiscalProvince       String?
+  fiscalCountryCode    String?        @default("ES")
+  paymentTermCode      String?
+  externalPartnerId    String? @ignore
+  active               Boolean        @default(true)
+  pricePerLinearMeter  Float          @default(0)
+  pricePerSquareMeter  Float          @default(0)
+  minimumRate          Float          @default(0)
+  grosorMm             Float?
+  grosorPrecio         Float?
+  specialPieces        SpecialPiece[]
+  deliveryNotes        DeliveryNote[]
+  invoices             Invoice[]
+  createdAt            DateTime       @default(now())
+  updatedAt            DateTime       @updatedAt
+}
+
+model SpecialPiece {
+  id         String   @id @default(uuid())
+  name       String
+  price      Float
+  customerId String
+  customer   Customer @relation(fields: [customerId], references: [id], onDelete: Cascade)
+}
+
+model DeliveryNote {
+  id           String             @id @default(uuid())
+  number       String             @unique
+  customerId   String
+  customer     Customer           @relation(fields: [customerId], references: [id])
+  customerName String
+  status       DeliveryNoteStatus @default(DRAFT)
+  notes        String?
+  totalAmount  Float              @default(0)
+  date         DateTime           @default(now())
+  items        DeliveryNoteItem[]
+  invoices     InvoiceDeliveryNote[]
+  createdAt    DateTime           @default(now())
+  updatedAt    DateTime           @updatedAt
+}
+
+model DeliveryNoteNumberSequence {
+  year         Int @id
+  lastSequence Int
+}
+
+// Historical table retained for databases with the original migration applied.
+model TelegramDeliveryNoteSession {
+  id                String   @id @default(uuid())
+  chatId            String
+  userId            String
+  lastUpdateId      Int      @default(0)
+  status            String   @default("COLLECTING")
+  draft             Json
+  proposal          Json?
+  proposalText      String?
+  proposalExpiresAt DateTime?
+  deliveryNoteId    String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@unique([chatId, userId])
+  @@ignore
+}
+
+model DeliveryNoteItem {
+  id             String       @id @default(uuid())
+  deliveryNoteId String
+  deliveryNote   DeliveryNote @relation(fields: [deliveryNoteId], references: [id], onDelete: Cascade)
+  description    String
+  color          String
+  texture        String       @default("NORMAL")
+  pricingMode    String       @default("DIMENSIONS")
+  customUnitPrice Float?
+  linearMeters   Float?
+  squareMeters   Float?
+  widthMm        Float?
+  heightMm       Float?
+  thickness      Float?
+  primer         Boolean      @default(false)
+  quantity       Int
+  unitPrice      Float
+  totalPrice     Float
+}
+
+model DailyDeliveryNotesReportUpload {
+  id                  String   @id @default(uuid())
+  reportDate          DateTime @unique
+  fileId              String
+  fileName            String
+  folderName          String
+  notesCount          Int
+  webViewLink         String?
+  lastSourceUpdatedAt DateTime
+  createdAt           DateTime @default(now())
+}
+
+enum DeliveryNoteStatus {
+  DRAFT
+  PENDING
+  REVIEWED
+  INVOICED
+}
+
+enum InvoiceLocalState {
+  CREATING
+  CREATED_REMOTE
+  LINKED
+  RECONCILING
+  FAILED
+}
+
+enum InvoiceStatus {
+  DRAFT
+  ISSUED
+  PAID
+  CANCELLED
+
+  @@map("DemoInvoiceState")
+}
+
+model InvoiceNumberSequence {
+  year         Int @id
+  lastSequence Int
+
+  @@map("DemoInvoiceNumberSequence")
+}
+
+enum OdooMoveState {
+  DRAFT
+  POSTED
+  CANCEL
+}
+
+enum VerifactuState {
+  NOT_SENT
+  PENDING
+  ACCEPTED
+  REJECTED
+}
+
+model Invoice {
+  id                     String            @id @default(uuid())
+  idempotencyKey         String            @unique
+  // Legacy columns are retained for existing databases and excluded from Prisma Client.
+  remoteReference        String?           @unique @ignore
+  series                 String?
+  number                 String?
+  customerId             String
+  customer               Customer          @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  customerLegalName      String
+  customerVat            String
+  customerFiscalStreet   String
+  customerFiscalStreet2  String?
+  customerFiscalCity     String
+  customerFiscalZip      String
+  customerProvince       String?
+  customerCountryCode    String
+  paymentTermCode        String?
+  subtotal               Decimal           @db.Decimal(12, 2)
+  taxRate                Decimal           @db.Decimal(5, 2)
+  taxAmount              Decimal           @db.Decimal(12, 2)
+  total                  Decimal           @db.Decimal(12, 2)
+  localState             InvoiceLocalState @default(CREATING) @ignore
+  status                 InvoiceStatus?    @map("demoState")
+  odooMoveState          OdooMoveState? @ignore
+  verifactuState         VerifactuState    @default(NOT_SENT) @ignore
+  externalInvoiceId      String? @ignore
+  verifactuDocumentId    String? @ignore
+  verifactuQrValue       String? @ignore
+  pdfAvailable           Boolean           @default(false)
+  lastErrorCode          String? @ignore
+  lastErrorMessage       String? @ignore
+  reconciliationAttempts Int               @default(0) @ignore
+  nextReconciliationAt   DateTime? @ignore
+  reconciliationLeaseUntil DateTime? @ignore
+  reconciliationLeaseToken String? @ignore
+  lines                  InvoiceLine[]
+  deliveryNotes          InvoiceDeliveryNote[]
+  createdAt              DateTime          @default(now())
+  updatedAt              DateTime          @updatedAt
+
+  @@index([localState, nextReconciliationAt])
+  @@index([verifactuState, nextReconciliationAt])
+}
+
+model InvoiceLine {
+  id          String   @id @default(uuid())
+  invoiceId   String
+  invoice     Invoice  @relation(fields: [invoiceId], references: [id], onDelete: Restrict)
+  description String
+  quantity    Decimal  @db.Decimal(12, 4)
+  unitPrice   Decimal  @db.Decimal(12, 4)
+  subtotal    Decimal  @db.Decimal(12, 2)
+  taxRate     Decimal  @db.Decimal(5, 2)
+  position    Int
+
+  @@unique([invoiceId, position])
+}
+
+model InvoiceDeliveryNote {
+  invoiceId      String
+  deliveryNoteId String   @unique
+  invoice        Invoice      @relation(fields: [invoiceId], references: [id], onDelete: Restrict)
+  deliveryNote   DeliveryNote @relation(fields: [deliveryNoteId], references: [id], onDelete: Restrict)
+
+  @@id([invoiceId, deliveryNoteId])
+}

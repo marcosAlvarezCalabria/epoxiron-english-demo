@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T13:12:24Z",
+  "title": "Design System: Epoxiron Demo English",
+  "extensions": {
+    "colorMeta": {
+      "petrol": {
+        "role": "secondary",
+        "displayName": "Petrol blue",
+        "tonalRamp": ["oklch(15% 0.012 226.0)", "oklch(26% 0.023 226.0)", "oklch(38% 0.037 226.0)", "oklch(50% 0.049 226.0)", "oklch(62% 0.052 226.0)", "oklch(74% 0.044 226.0)", "oklch(86% 0.029 226.0)", "oklch(95% 0.012 226.0)"]
+      },
+      "petrol-active": {
+        "role": "secondary",
+        "displayName": "Active petrol",
+        "tonalRamp": ["oklch(15% 0.015 227.3)", "oklch(26% 0.028 227.3)", "oklch(38% 0.045 227.3)", "oklch(50% 0.060 227.3)", "oklch(62% 0.063 227.3)", "oklch(74% 0.053 227.3)", "oklch(86% 0.034 227.3)", "oklch(95% 0.014 227.3)"]
+      },
+      "rail-ink": {
+        "role": "neutral",
+        "displayName": "Light rail text",
+        "tonalRamp": ["oklch(15% 0.003 217.5)", "oklch(26% 0.005 217.5)", "oklch(38% 0.008 217.5)", "oklch(50% 0.011 217.5)", "oklch(62% 0.011 217.5)", "oklch(74% 0.010 217.5)", "oklch(86% 0.006 217.5)", "oklch(95% 0.003 217.5)"]
+      },
+      "rail-muted": {
+        "role": "neutral",
+        "displayName": "Muted rail text",
+        "tonalRamp": ["oklch(15% 0.007 222.3)", "oklch(26% 0.013 222.3)", "oklch(38% 0.021 222.3)", "oklch(50% 0.027 222.3)", "oklch(62% 0.029 222.3)", "oklch(74% 0.024 222.3)", "oklch(86% 0.016 222.3)", "oklch(95% 0.007 222.3)"]
+      },
+      "amber": {
+        "role": "primary",
+        "displayName": "Workshop amber",
+        "tonalRamp": ["oklch(15% 0.034 79.7)", "oklch(26% 0.064 79.7)", "oklch(38% 0.102 79.7)", "oklch(50% 0.134 79.7)", "oklch(62% 0.141 79.7)", "oklch(74% 0.119 79.7)", "oklch(86% 0.078 79.7)", "oklch(95% 0.032 79.7)"]
+      },
+      "amber-hover": {
+        "role": "primary",
+        "displayName": "Hover amber",
+        "tonalRamp": ["oklch(15% 0.029 81.3)", "oklch(26% 0.055 81.3)", "oklch(38% 0.088 81.3)", "oklch(50% 0.116 81.3)", "oklch(62% 0.123 81.3)", "oklch(74% 0.103 81.3)", "oklch(86% 0.067 81.3)", "oklch(95% 0.028 81.3)"]
+      },
+      "amber-ink": {
+        "role": "primary",
+        "displayName": "Text on amber",
+        "tonalRamp": ["oklch(15% 0.006 84.0)", "oklch(26% 0.012 84.0)", "oklch(38% 0.019 84.0)", "oklch(50% 0.025 84.0)", "oklch(62% 0.027 84.0)", "oklch(74% 0.022 84.0)", "oklch(86% 0.015 84.0)", "oklch(95% 0.006 84.0)"]
+      },
+      "pending-ink": {
+        "role": "secondary",
+        "displayName": "Pending text",
+        "tonalRamp": ["oklch(15% 0.024 67.2)", "oklch(26% 0.045 67.2)", "oklch(38% 0.073 67.2)", "oklch(50% 0.096 67.2)", "oklch(62% 0.101 67.2)", "oklch(74% 0.085 67.2)", "oklch(86% 0.055 67.2)", "oklch(95% 0.023 67.2)"]
+      },
+      "pending-fill": {
+        "role": "secondary",
+        "displayName": "Pending fill",
+        "tonalRamp": ["oklch(15% 0.008 87.1)", "oklch(26% 0.016 87.1)", "oklch(38% 0.025 87.1)", "oklch(50% 0.033 87.1)", "oklch(62% 0.035 87.1)", "oklch(74% 0.029 87.1)", "oklch(86% 0.019 87.1)", "oklch(95% 0.008 87.1)"]
+      },
+      "review-ink": {
+        "role": "secondary",
+        "displayName": "Review green",
+        "tonalRamp": ["oklch(15% 0.021 156.1)", "oklch(26% 0.039 156.1)", "oklch(38% 0.063 156.1)", "oklch(50% 0.083 156.1)", "oklch(62% 0.087 156.1)", "oklch(74% 0.073 156.1)", "oklch(86% 0.048 156.1)", "oklch(95% 0.020 156.1)"]
+      },
+      "review-fill": {
+        "role": "secondary",
+        "displayName": "Review fill",
+        "tonalRamp": ["oklch(15% 0.005 157.9)", "oklch(26% 0.009 157.9)", "oklch(38% 0.014 157.9)", "oklch(50% 0.018 157.9)", "oklch(62% 0.019 157.9)", "oklch(74% 0.016 157.9)", "oklch(86% 0.010 157.9)", "oklch(95% 0.004 157.9)"]
+      },
+      "invoiced-ink": {
+        "role": "secondary",
+        "displayName": "Invoiced blue",
+        "tonalRamp": ["oklch(15% 0.017 229.1)", "oklch(26% 0.032 229.1)", "oklch(38% 0.051 229.1)", "oklch(50% 0.067 229.1)", "oklch(62% 0.071 229.1)", "oklch(74% 0.060 229.1)", "oklch(86% 0.039 229.1)", "oklch(95% 0.016 229.1)"]
+      },
+      "invoiced-fill": {
+        "role": "secondary",
+        "displayName": "Invoiced fill",
+        "tonalRamp": ["oklch(15% 0.004 229.0)", "oklch(26% 0.007 229.0)", "oklch(38% 0.011 229.0)", "oklch(50% 0.014 229.0)", "oklch(62% 0.015 229.0)", "oklch(74% 0.013 229.0)", "oklch(86% 0.008 229.0)", "oklch(95% 0.003 229.0)"]
+      },
+      "error-ink": {
+        "role": "error",
+        "displayName": "Brick red",
+        "tonalRamp": ["oklch(15% 0.031 29.9)", "oklch(26% 0.057 29.9)", "oklch(38% 0.092 29.9)", "oklch(50% 0.121 29.9)", "oklch(62% 0.128 29.9)", "oklch(74% 0.107 29.9)", "oklch(86% 0.070 29.9)", "oklch(95% 0.029 29.9)"]
+      },
+      "error-fill": {
+        "role": "error",
+        "displayName": "Pale red",
+        "tonalRamp": ["oklch(15% 0.005 29.5)", "oklch(26% 0.009 29.5)", "oklch(38% 0.014 29.5)", "oklch(50% 0.018 29.5)", "oklch(62% 0.019 29.5)", "oklch(74% 0.016 29.5)", "oklch(86% 0.010 29.5)", "oklch(95% 0.004 29.5)"]
+      },
+      "focus-blue": {
+        "role": "secondary",
+        "displayName": "Focus blue",
+        "tonalRamp": ["oklch(15% 0.019 228.1)", "oklch(26% 0.035 228.1)", "oklch(38% 0.056 228.1)", "oklch(50% 0.073 228.1)", "oklch(62% 0.077 228.1)", "oklch(74% 0.065 228.1)", "oklch(86% 0.043 228.1)", "oklch(95% 0.018 228.1)"]
+      },
+      "focus-amber": {
+        "role": "primary",
+        "displayName": "Petrol surface focus amber",
+        "tonalRamp": ["oklch(15% 0.023 86.9)", "oklch(26% 0.043 86.9)", "oklch(38% 0.069 86.9)", "oklch(50% 0.091 86.9)", "oklch(62% 0.095 86.9)", "oklch(74% 0.080 86.9)", "oklch(86% 0.052 86.9)", "oklch(95% 0.022 86.9)"]
+      },
+      "work-slate": {
+        "role": "neutral",
+        "displayName": "Pale work slate",
+        "tonalRamp": ["oklch(15% 0.002 228.9)", "oklch(26% 0.003 228.9)", "oklch(38% 0.005 228.9)", "oklch(50% 0.007 228.9)", "oklch(62% 0.008 228.9)", "oklch(74% 0.006 228.9)", "oklch(86% 0.004 228.9)", "oklch(95% 0.002 228.9)"]
+      },
+      "panel-white": {
+        "role": "neutral",
+        "displayName": "Panel white",
+        "tonalRamp": ["oklch(15% 0.000 0.0)", "oklch(26% 0.000 0.0)", "oklch(38% 0.000 0.0)", "oklch(50% 0.000 0.0)", "oklch(62% 0.000 0.0)", "oklch(74% 0.000 0.0)", "oklch(86% 0.000 0.0)", "oklch(95% 0.000 0.0)"]
+      },
+      "quiet-slate": {
+        "role": "neutral",
+        "displayName": "Quiet slate",
+        "tonalRamp": ["oklch(15% 0.001 236.5)", "oklch(26% 0.002 236.5)", "oklch(38% 0.003 236.5)", "oklch(50% 0.004 236.5)", "oklch(62% 0.004 236.5)", "oklch(74% 0.004 236.5)", "oklch(86% 0.002 236.5)", "oklch(95% 0.001 236.5)"]
+      },
+      "slate-line": {
+        "role": "neutral",
+        "displayName": "Slate line",
+        "tonalRamp": ["oklch(15% 0.004 234.5)", "oklch(26% 0.008 234.5)", "oklch(38% 0.013 234.5)", "oklch(50% 0.017 234.5)", "oklch(62% 0.018 234.5)", "oklch(74% 0.015 234.5)", "oklch(86% 0.010 234.5)", "oklch(95% 0.004 234.5)"]
+      },
+      "work-ink": {
+        "role": "neutral",
+        "displayName": "Work ink",
+        "tonalRamp": ["oklch(15% 0.010 229.4)", "oklch(26% 0.019 229.4)", "oklch(38% 0.030 229.4)", "oklch(50% 0.040 229.4)", "oklch(62% 0.042 229.4)", "oklch(74% 0.035 229.4)", "oklch(86% 0.023 229.4)", "oklch(95% 0.010 229.4)"]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Muted ink",
+        "tonalRamp": ["oklch(15% 0.009 232.1)", "oklch(26% 0.016 232.1)", "oklch(38% 0.026 232.1)", "oklch(50% 0.034 232.1)", "oklch(62% 0.036 232.1)", "oklch(74% 0.030 232.1)", "oklch(86% 0.020 232.1)", "oklch(95% 0.008 232.1)"]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Page heading",
+        "purpose": "Page headings use self-hosted Barlow Bold (700), with Latin and Latin Extended subsets."
+      },
+      "section-title": {
+        "displayName": "Section title",
+        "purpose": "Queue and review headings."
+      },
+      "body": {
+        "displayName": "Work text",
+        "purpose": "General work text and supporting copy."
+      },
+      "control": {
+        "displayName": "Control label",
+        "purpose": "Primary and secondary button labels."
+      },
+      "status-label": {
+        "displayName": "Status label",
+        "purpose": "Compact text paired with status colour."
+      },
+      "figure": {
+        "displayName": "Summary figure",
+        "purpose": "Daily counts and total at wider widths."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating",
+        "value": "var(--epx-floating-shadow, 0 16px 48px rgb(16 47 60 / 0.18))",
+        "purpose": "Separate floating dialogs, sheets and the calculator from the work area."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-hover",
+        "value": "140ms ease",
+        "purpose": "Fade colour and border changes on buttons and navigation."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Shorten animations and transitions when reduced motion is requested."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-brand-mark",
+        "value": "360px"
+      },
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Amber action used for new entry and sign-in.",
+      "html": "<button class=\"ds-primary\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 4.5v15m7.5-7.5h-15\"></path></svg>New delivery note</button>",
+      "css": ".ds-primary { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: .45rem; padding: .5rem .8rem; border: 1px solid #d49c30; border-radius: 8px; background: var(--epx-accent, #eeb344); color: #272012; text-align: center; font: 600 .875rem/1.2 \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; transition: background-color 140ms ease, border-color 140ms ease; } .ds-primary:disabled { opacity: .66; cursor: not-allowed; } .ds-primary:focus-visible { outline: 2px solid var(--epx-focus, #23657f); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-primary { transition-duration: 0.01ms; } } .ds-primary:not(:disabled):hover { background: #f4c368; border-color: #af7717; }"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Bordered white action used for supporting tools and links.",
+      "html": "<button class=\"ds-secondary\" type=\"button\">Print or save as PDF</button>",
+      "css": ".ds-secondary { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: .45rem; padding: .5rem .8rem; border: 1px solid var(--epx-surface-raised, #cad7df); border-radius: 8px; background: var(--epx-surface, #ffffff); color: var(--epx-text, #173441); text-align: center; font: 600 .875rem/1.2 \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; transition: background-color 140ms ease, border-color 140ms ease; } .ds-secondary:disabled { opacity: .66; cursor: not-allowed; } .ds-secondary:focus-visible { outline: 2px solid var(--epx-focus, #23657f); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-secondary { transition-duration: 0.01ms; } } .ds-secondary:not(:disabled):hover { background: var(--epx-surface-soft, #f5f8fa); border-color: #8ca3af; }"
+    },
+    {
+      "name": "Sign-in field",
+      "kind": "input",
+      "refersTo": "text-field",
+      "description": "A rounded white input with a persistent field label.",
+      "html": "<label class=\"ds-field-label\">Email address<input class=\"ds-field\" autocomplete=\"username\" name=\"email\" required type=\"email\"></label>",
+      "css": ".ds-field-label { display: grid; gap: 8px; max-width: 100%; color: var(--epx-text, #173441); font: 500 .875rem/1.25rem \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; } .ds-field { min-height: 44px; min-width: 0; box-sizing: border-box; padding: 8px 12px; border: 1px solid var(--epx-surface-raised, #cad7df); border-radius: 8px; background: var(--epx-surface, #ffffff); color: var(--epx-text, #173441); font: 400 1rem/1.5rem \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; } .ds-field:focus-visible { outline: 2px solid var(--epx-focus, #23657f); outline-offset: 3px; }"
+    },
+    {
+      "name": "Workshop navigation rail",
+      "kind": "nav",
+      "refersTo": "navigation-rail",
+      "description": "Five workshop destinations, with a labelled current item and a contrasting focus outline.",
+      "html": "<nav class=\"ds-rail\" aria-label=\"Main navigation\"><ul class=\"ds-rail-list\"><li><a class=\"ds-rail-link\" href=\"#today\" aria-current=\"page\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25\"></path></svg><span>Today</span></a></li><li><a class=\"ds-rail-link\" href=\"#delivery-notes\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m20.25 7.5-.625 10.632a2.25 2.25 0 0 1-2.247 2.118H6.622a2.25 2.25 0 0 1-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125Z\"></path></svg><span>Delivery notes</span></a></li><li><a class=\"ds-rail-link\" href=\"#customers\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Z\"></path></svg><span>Customers</span></a></li><li><a class=\"ds-rail-link\" href=\"#invoices\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path></svg><span>Invoices</span></a></li><li><a class=\"ds-rail-link\" href=\"#library\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3.75 9.776c.112-.017.227-.026.344-.026h15.812c.117 0 .232.009.344.026m-16.5 0a2.25 2.25 0 0 0-1.883 2.542l.857 6a2.25 2.25 0 0 0 2.227 1.932H19.05a2.25 2.25 0 0 0 2.227-1.932l.857-6a2.25 2.25 0 0 0-1.883-2.542m-16.5 0V6A2.25 2.25 0 0 1 6 3.75h3.879a1.5 1.5 0 0 1 1.06.44l2.122 2.12a1.5 1.5 0 0 0 1.06.44H18A2.25 2.25 0 0 1 20.25 9v.776\"></path></svg><span>Library</span></a></li></ul></nav>",
+      "css": ".ds-rail { max-width: 220px; padding: 24px 14px 18px; background: var(--epx-rail, #123b4a); color: var(--epx-rail-ink, #edf7fa); } .ds-rail-list { display: grid; gap: 4px; list-style: none; margin: 0; padding: 0; } .ds-rail-link { display: flex; align-items: center; gap: 11px; min-height: 46px; padding: 0 12px; border-radius: 8px; color: var(--epx-rail-muted, #b9d1da); text-decoration: none; font: 600 .875rem/1.15 \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; transition: background-color 140ms ease, color 140ms ease; } .ds-rail-link svg { flex: none; } .ds-rail-link:hover, .ds-rail-link[aria-current=\"page\"] { color: #fff; background: var(--epx-rail-active, #24566a); } .ds-rail-link[aria-current=\"page\"] svg { color: var(--epx-accent, #eeb344); } .ds-rail-link:focus-visible { outline: 2px solid #ffe099; outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-rail-link { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Work panel",
+      "kind": "card",
+      "refersTo": "work-panel",
+      "description": "Fine-bordered white container with a divided heading and content.",
+      "html": "<section class=\"ds-work-panel\"><h2 class=\"ds-work-panel-title\">Today's queue</h2><p class=\"ds-work-panel-message\">No delivery notes for today.</p></section>",
+      "css": ".ds-work-panel { min-width: 0; border: 1px solid var(--epx-surface-raised, #cad7df); border-radius: var(--epx-radius, 12px); background: var(--epx-surface, #ffffff); color: var(--epx-text, #173441); } .ds-work-panel-title { margin: 0; padding: 16px; border-bottom: 1px solid var(--epx-surface-raised, #cad7df); font: 700 1.125rem/1.75rem \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; } .ds-work-panel-message { margin: 0; padding: 36px 20px; color: var(--epx-text-muted, #4a626f); font: 400 .875rem/1.25rem \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; } @media (min-width: 640px) { .ds-work-panel-title { padding-inline: 20px; } }"
+    },
+    {
+      "name": "Draft status",
+      "kind": "chip",
+      "refersTo": "status-draft",
+      "description": "Label for a delivery note in the draft state.",
+      "html": "<span class=\"ds-status\">Draft</span>",
+      "css": ".ds-status { display: inline-flex; max-width: 100%; align-items: center; gap: .35rem; padding: .28rem .62rem; border: 1px solid var(--epx-surface-raised, #cad7df); border-radius: 999px; background: var(--epx-surface-soft, #f5f8fa); color: var(--epx-text-muted, #4a626f); font: 650 .75rem/1.15 \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; }"
+    },
+    {
+      "name": "Pending status",
+      "kind": "chip",
+      "refersTo": "status-pending",
+      "description": "Label for a delivery note in the pending state.",
+      "html": "<span class=\"ds-status\">Pending</span>",
+      "css": ".ds-status { display: inline-flex; max-width: 100%; align-items: center; gap: .35rem; padding: .28rem .62rem; border: 1px solid var(--epx-accent-line, #e3c083); border-radius: 999px; background: var(--epx-accent-soft, #fbf0d7); color: var(--epx-accent-strong, #83510d); font: 650 .75rem/1.15 \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; }"
+    },
+    {
+      "name": "Reviewed status",
+      "kind": "chip",
+      "refersTo": "status-reviewed",
+      "description": "Label for a delivery note in the reviewed state.",
+      "html": "<span class=\"ds-status\">Reviewed</span>",
+      "css": ".ds-status { display: inline-flex; max-width: 100%; align-items: center; gap: .35rem; padding: .28rem .62rem; border: 1px solid var(--epx-success-line, #b9dac6); border-radius: 999px; background: var(--epx-success-soft, #e6f4eb); color: var(--epx-success, #22623f); font: 650 .75rem/1.15 \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; }"
+    },
+    {
+      "name": "Invoiced status",
+      "kind": "chip",
+      "refersTo": "status-invoiced",
+      "description": "Label for a delivery note in the invoiced state.",
+      "html": "<span class=\"ds-status\">Invoiced</span>",
+      "css": ".ds-status { display: inline-flex; max-width: 100%; align-items: center; gap: .35rem; padding: .28rem .62rem; border: 1px solid #bcd6e2; border-radius: 999px; background: #e8f4fa; color: #205a72; font: 650 .75rem/1.15 \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; }"
+    },
+    {
+      "name": "Review progress",
+      "kind": "custom",
+      "refersTo": "review-progress",
+      "description": "Native progress bar paired with a percentage and the reviewed or invoiced count.",
+      "html": "<div class=\"ds-review\"><div class=\"ds-review-summary\"><strong>50%</strong><span>Reviewed or invoiced</span></div><progress class=\"ds-review-track\" aria-label=\"Review progress\" max=\"1\" value=\".5\"></progress><p class=\"ds-review-count\">2 of 4 delivery notes</p></div>",
+      "css": ".ds-review { font: 400 .875rem/1.25rem \"Segoe UI Variable Text\", \"Segoe UI\", system-ui, sans-serif; color: var(--epx-text-muted, #4a626f); font-variant-numeric: tabular-nums; } .ds-review-summary { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; font-weight: 600; } .ds-review-summary strong { font-size: 1.5rem; line-height: 2rem; color: var(--epx-success, #22623f); } .ds-review-track { display: block; appearance: none; overflow: hidden; width: 100%; height: 10px; margin-top: 12px; border: 0; border-radius: 999px; background: var(--epx-surface-raised, #cad7df); } .ds-review-track::-webkit-progress-bar { background: var(--epx-surface-raised, #cad7df); } .ds-review-track::-webkit-progress-value { background: var(--epx-success, #22623f); } .ds-review-track::-moz-progress-bar { background: var(--epx-success, #22623f); } .ds-review-count { margin: 12px 0 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Workshop desk",
+    "overview": "A petrol frame anchors the workshop interface. A pale slate background and white, finely bordered panels keep the day's figures, queue and review progress easy to scan.\n\nThe interface supports short visits at a workstation or on a phone. Keep navigation familiar, amounts aligned, and the next action visible alongside the work it affects.",
+    "keyCharacteristics": [
+      "Petrol navigation and a pale slate work surface",
+      "White panels with fine borders and moderately rounded corners",
+      "Amber primary actions and labelled status colours",
+      "Compact rows and tabular figures"
+    ],
+    "rules": [
+      {
+        "name": "The Status Label Rule",
+        "body": "Pair each status colour with a visible, localised label.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Use tabular numerals for counts, percentages and amounts. Right-align amounts in queue rows and keep localised formatting.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mobile Header Rule",
+        "body": "Keep the Epoxiron name and localised fictional-data label visible in the mobile header. Display the swatch mark from 360px.",
+        "section": "layout"
+      },
+      {
+        "name": "The Keyboard Focus Rule",
+        "body": "Show a visible outline (2px with a 3px offset) on keyboard focus. Use blue on light surfaces and pale amber in petrol navigation.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do use the same five labelled destinations and order in both navigation layouts.",
+      "Do keep the status text and tabular amount visible when a queue row wraps.",
+      "Do group related figures in one panel and separate them with fine dividers.",
+      "Do preserve visible keyboard focus on light and petrol surfaces."
+    ],
+    "donts": []
+  }
+}
